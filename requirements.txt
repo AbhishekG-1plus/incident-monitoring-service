@@ -1,0 +1,4 @@
+aiohttp>=3.9,<4
+feedparser>=6.0,<7
+fastapi>=0.110,<1
+uvicorn[standard]>=0.29,<1
